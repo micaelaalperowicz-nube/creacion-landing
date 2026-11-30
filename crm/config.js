@@ -1,0 +1,1 @@
+const RV_CONFIG={"url":"https://zsnedogmalmxeeoldrsb.supabase.co","key":"sb_publishable_UQcC321CHybrRIt4NpMfOg_u01wuZZd"};

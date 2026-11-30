@@ -1,0 +1,2 @@
+# Rental Vial CRM
+Preview estática independiente. Usa exclusivamente la clave publicable y Supabase Auth + RLS. No contiene claves privadas. Sesión en memoria. Vista inicial limitada a 500 oportunidades recientes; métricas preliminares sobre ese conjunto. Usuarios autorizados mediante team_members. No incluye WhatsApp API.
