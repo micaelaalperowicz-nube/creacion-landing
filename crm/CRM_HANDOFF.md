@@ -151,4 +151,4 @@ Ingresos = importe **acordado** del alquiler (≠ cobrado, ≠ margen).
 | Fecha | Commit | Autor | Descripción |
 |---|---|---|---|
 | 2026-11-30 | `7b5d951` | (base) | Punto de partida: `rental-vial/crm-panel` |
-| 2026-12-01 | _ver `git log`_ | Claude | Baseline de migraciones + integración Meta (migraciones, Edge Function, pruebas, handoff) |
+| 2026-12-01 | `5c183e7` | Claude | Baseline de migraciones + integración Meta (migraciones, Edge Function, pruebas, handoff) |
