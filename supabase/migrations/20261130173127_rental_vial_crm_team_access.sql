@@ -1,0 +1,11 @@
+-- BASELINE: copia literal de la migración ya aplicada (version 20261130173127). NO volver a ejecutar.
+alter table public.leads add column is_test boolean not null default false;
+update public.leads set is_test=true where id='b3a8580d-2c51-4cea-b474-605c80ec6c82';
+grant select on public.team_members to authenticated;
+create policy rv_self_membership on public.team_members for select to authenticated using (user_id=(select auth.uid()) and active);
+do $$ declare t text; begin foreach t in array array['contacts','leads','attribution','followups','quotes','rentals','conversations','messages','status_history'] loop execute format('grant select on public.%I to authenticated',t); execute format('create policy rv_team_read on public.%I for select to authenticated using (exists(select 1 from public.team_members m where m.user_id=(select auth.uid()) and m.active and m.role in (''admin'',''sales'')))',t); end loop; end $$;
+grant update(status,loss_reason,updated_at) on public.leads to authenticated;
+create policy rv_team_update on public.leads for update to authenticated using (not is_test and exists(select 1 from public.team_members m where m.user_id=(select auth.uid()) and m.active and m.role in ('admin','sales'))) with check (not is_test and exists(select 1 from public.team_members m where m.user_id=(select auth.uid()) and m.active and m.role in ('admin','sales')));
+grant insert(lead_id,old_status,new_status,changed_by) on public.status_history to authenticated;
+create policy rv_team_history_insert on public.status_history for insert to authenticated with check (exists(select 1 from public.team_members m where m.user_id=(select auth.uid()) and m.active and m.role in ('admin','sales') and m.id=changed_by));
+create or replace function public.rv_track_status() returns trigger language plpgsql security invoker set search_path='' as $$ declare actor uuid; begin select id into actor from public.team_members where user_id=(select auth.uid()) and active; if tg_op='INSERT' then insert into public.status_history(lead_id,new_status,changed_by) values(new.id,new.status,actor); elsif old.status is distinct from new.status then insert into public.status_history(lead_id,old_status,new_status,changed_by) values(new.id,old.status,new.status,actor); end if; return new; end; $$;

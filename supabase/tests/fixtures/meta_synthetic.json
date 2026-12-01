@@ -1,0 +1,3106 @@
+{
+ "note": "DATOS SINTÉTICOS (IDs, nombres e importes ficticios) con la misma estructura que la Graph API. Cuenta ficticia 111111111111111. No representan Rental Vial.",
+ "account_id": "111111111111111",
+ "spend_total": 339970.24,
+ "insights": [
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000010",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "2559.51",
+   "impressions": "1023",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000011",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "896.73",
+   "impressions": "2253",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "47"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000012",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "352.32",
+   "impressions": "915",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "27"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000013",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "934.48",
+   "impressions": "2952",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "38"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000014",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "2601.29",
+   "impressions": "1859",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "34"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000015",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "2359.12",
+   "impressions": "673",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "51"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000016",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "2794.07",
+   "impressions": "1398",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "21"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000017",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "413.33",
+   "impressions": "2492",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "24"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000018",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "1061.76",
+   "impressions": "2216",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000019",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "503.68",
+   "impressions": "2281",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "59"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000020",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "1176.25",
+   "impressions": "1501",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "40"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000021",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "2311.52",
+   "impressions": "953",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "45"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000022",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "3093.41",
+   "impressions": "433",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000023",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "1523.60",
+   "impressions": "1514",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "29"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000024",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "654.80",
+   "impressions": "2894",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "22"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000025",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "3746.94",
+   "impressions": "720",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "41"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000026",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "2138.89",
+   "impressions": "1125",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "15"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000027",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "3958.15",
+   "impressions": "919",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "40"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000028",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "2740.03",
+   "impressions": "249",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "53"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000029",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "920.05",
+   "impressions": "1663",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000030",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "1074.62",
+   "impressions": "2343",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000031",
+   "date_start": "2026-11-23",
+   "date_stop": "2026-11-23",
+   "spend": "3506.09",
+   "impressions": "1640",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "20"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000010",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "3539.31",
+   "impressions": "1104",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "41"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000011",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "562.82",
+   "impressions": "1096",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "47"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000012",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "2989.32",
+   "impressions": "1655",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "27"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000013",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "1451.18",
+   "impressions": "392",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000014",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "3024.35",
+   "impressions": "675",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "55"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000015",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "3169.36",
+   "impressions": "1596",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "27"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000016",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "1529.57",
+   "impressions": "2286",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "29"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000017",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "3443.81",
+   "impressions": "489",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000018",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "2728.43",
+   "impressions": "2645",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "34"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000019",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "1364.00",
+   "impressions": "1878",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000020",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "17.97",
+   "impressions": "1098",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "46"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000021",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "3887.69",
+   "impressions": "2581",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000022",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "1197.29",
+   "impressions": "834",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "40"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000023",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "615.59",
+   "impressions": "22",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000024",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "2397.78",
+   "impressions": "1279",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "31"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000025",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "961.61",
+   "impressions": "342",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000026",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "347.19",
+   "impressions": "2201",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "31"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000027",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "3064.51",
+   "impressions": "2271",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000028",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "664.68",
+   "impressions": "1753",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "33"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000029",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "3857.63",
+   "impressions": "2845",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "59"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000030",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "808.60",
+   "impressions": "2771",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000031",
+   "date_start": "2026-11-24",
+   "date_stop": "2026-11-24",
+   "spend": "2601.26",
+   "impressions": "1869",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "28"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000010",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "488.41",
+   "impressions": "2429",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "14"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000011",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "2217.92",
+   "impressions": "2919",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "37"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000012",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "2526.26",
+   "impressions": "1373",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "14"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000013",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "288.08",
+   "impressions": "897",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "15"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000014",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "2159.24",
+   "impressions": "2358",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "46"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000015",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "2306.97",
+   "impressions": "1687",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000016",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "765.69",
+   "impressions": "1471",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000017",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "1697.20",
+   "impressions": "241",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "29"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000018",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "2695.09",
+   "impressions": "1409",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "41"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000019",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "3203.37",
+   "impressions": "2216",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "6"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000020",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "1797.21",
+   "impressions": "1043",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "27"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000021",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "3498.57",
+   "impressions": "2274",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000022",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "396.15",
+   "impressions": "80",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "41"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000023",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "3876.14",
+   "impressions": "988",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "59"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000024",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "669.41",
+   "impressions": "1662",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "31"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000025",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "3610.26",
+   "impressions": "1619",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000026",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "1064.49",
+   "impressions": "1188",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "50"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000027",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "1694.91",
+   "impressions": "2296",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "46"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000028",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "2649.18",
+   "impressions": "911",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "31"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000029",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "3874.99",
+   "impressions": "269",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "37"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000030",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "2993.16",
+   "impressions": "2079",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "3"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000031",
+   "date_start": "2026-11-25",
+   "date_stop": "2026-11-25",
+   "spend": "3677.95",
+   "impressions": "348",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "33"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000010",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "3406.11",
+   "impressions": "2785",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000011",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "3447.97",
+   "impressions": "1028",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "25"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000012",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "2317.78",
+   "impressions": "1737",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000013",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "2631.21",
+   "impressions": "1088",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "36"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000014",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "821.02",
+   "impressions": "1107",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "45"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000015",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "1586.16",
+   "impressions": "1892",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000016",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "1268.13",
+   "impressions": "58",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000017",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "1835.85",
+   "impressions": "320",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "36"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000018",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "2152.85",
+   "impressions": "301",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "32"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000019",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "3517.68",
+   "impressions": "2245",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "23"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000020",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "2815.64",
+   "impressions": "2698",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "39"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000021",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "2118.12",
+   "impressions": "1246",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000022",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "3727.37",
+   "impressions": "570",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000023",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "1061.54",
+   "impressions": "656",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "56"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000024",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "1093.03",
+   "impressions": "853",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "38"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000025",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "2751.55",
+   "impressions": "1048",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "54"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000026",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "3621.82",
+   "impressions": "1754",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "54"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000027",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "3318.25",
+   "impressions": "2629",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "2"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000028",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "3919.29",
+   "impressions": "2279",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000029",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "2824.14",
+   "impressions": "2850",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "35"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000030",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "3616.19",
+   "impressions": "2405",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "34"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000031",
+   "date_start": "2026-11-26",
+   "date_stop": "2026-11-26",
+   "spend": "2212.34",
+   "impressions": "1513",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "27"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000010",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "3596.43",
+   "impressions": "183",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "50"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000011",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "3596.20",
+   "impressions": "2751",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000012",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "415.66",
+   "impressions": "1684",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "49"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000013",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "3895.48",
+   "impressions": "685",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "47"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000014",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "3904.94",
+   "impressions": "121",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "51"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000015",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "721.55",
+   "impressions": "1706",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "59"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000016",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "3209.93",
+   "impressions": "1036",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "55"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000017",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "1070.89",
+   "impressions": "1586",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "50"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000018",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "3489.31",
+   "impressions": "837",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "54"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000019",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "3267.26",
+   "impressions": "952",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "29"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000020",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "895.58",
+   "impressions": "1161",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000021",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "3458.09",
+   "impressions": "2106",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "49"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000022",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "1601.72",
+   "impressions": "133",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "53"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000023",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "465.79",
+   "impressions": "176",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "16"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000024",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "438.07",
+   "impressions": "1304",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "27"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000025",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "1748.39",
+   "impressions": "798",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "32"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000026",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "1022.62",
+   "impressions": "2149",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "45"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000027",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "3702.67",
+   "impressions": "2766",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "34"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000028",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "792.16",
+   "impressions": "1372",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "27"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000029",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "2494.51",
+   "impressions": "2968",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000030",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "3600.69",
+   "impressions": "1692",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "32"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000031",
+   "date_start": "2026-11-27",
+   "date_stop": "2026-11-27",
+   "spend": "1308.10",
+   "impressions": "805",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "44"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000010",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "1684.68",
+   "impressions": "732",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "60"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000011",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "2463.98",
+   "impressions": "21",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000012",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "1218.98",
+   "impressions": "2395",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000013",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "2428.61",
+   "impressions": "1831",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000014",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "2704.13",
+   "impressions": "715",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "32"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000015",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "2637.11",
+   "impressions": "2612",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000016",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "2478.95",
+   "impressions": "982",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000017",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "2692.82",
+   "impressions": "623",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000018",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "102.58",
+   "impressions": "2523",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000019",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "3399.70",
+   "impressions": "2599",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000020",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "2304.81",
+   "impressions": "2044",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "45"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000021",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "1601.61",
+   "impressions": "42",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000022",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "3571.18",
+   "impressions": "456",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "55"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000023",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "3114.79",
+   "impressions": "2141",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "14"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000024",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "1860.88",
+   "impressions": "1889",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "35"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000025",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "537.69",
+   "impressions": "2309",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "29"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000026",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "2383.83",
+   "impressions": "1832",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "60"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000027",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "2452.55",
+   "impressions": "1767",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "46"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000028",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "3323.12",
+   "impressions": "671",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "35"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000029",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "2975.90",
+   "impressions": "1032",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "30"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000030",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "3360.25",
+   "impressions": "2155",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000031",
+   "date_start": "2026-11-28",
+   "date_stop": "2026-11-28",
+   "spend": "1940.97",
+   "impressions": "2942",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "15"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000010",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "1146.48",
+   "impressions": "2232",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000011",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "326.91",
+   "impressions": "645",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "9"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000012",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "2827.14",
+   "impressions": "1375",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000013",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "2172.73",
+   "impressions": "1615",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "26"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "ad_id": "900000000000014",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "3619.83",
+   "impressions": "100",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "37"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "ad_id": "900000000000015",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "3427.64",
+   "impressions": "1973",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "48"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000016",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "28.55",
+   "impressions": "1736",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "22"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000017",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "2155.19",
+   "impressions": "2490",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "47"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000018",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "3591.76",
+   "impressions": "2009",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "31"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000019",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "120.95",
+   "impressions": "1676",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "21"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000020",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "2898.10",
+   "impressions": "542",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "53"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000021",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "3922.98",
+   "impressions": "2444",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "34"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000022",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "2259.75",
+   "impressions": "575",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "ad_id": "900000000000023",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "3468.07",
+   "impressions": "1360",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "11"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000024",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "850.58",
+   "impressions": "1572",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000025",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "1116.64",
+   "impressions": "1053",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "60"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "ad_id": "900000000000026",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "3340.47",
+   "impressions": "233",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "30"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "ad_id": "900000000000027",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "3999.63",
+   "impressions": "2689",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "22"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000028",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "165.83",
+   "impressions": "836",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "ad_id": "900000000000029",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "3357.72",
+   "impressions": "1959",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "39"
+    },
+    {
+     "action_type": "onsite_conversion.messaging_conversation_started_7d",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000030",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "2679.49",
+   "impressions": "1924",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "36"
+    }
+   ]
+  },
+  {
+   "account_id": "111111111111111",
+   "account_currency": "ARS",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "ad_id": "900000000000031",
+   "date_start": "2026-11-29",
+   "date_stop": "2026-11-29",
+   "spend": "2799.36",
+   "impressions": "2501",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "49"
+    }
+   ]
+  }
+ ],
+ "campaigns": [
+  {
+   "id": "900000000000001",
+   "name": "SINT | Campaña 1",
+   "objective": "OUTCOME_ENGAGEMENT",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000002",
+   "name": "SINT | Campaña 2",
+   "objective": "OUTCOME_TRAFFIC",
+   "effective_status": "ACTIVE"
+  }
+ ],
+ "adsets": [
+  {
+   "id": "900000000000003",
+   "name": "SINT | Conjunto 1",
+   "campaign_id": "900000000000001",
+   "daily_budget": "585000",
+   "optimization_goal": "CONVERSATIONS",
+   "destination_type": "WHATSAPP",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000004",
+   "name": "SINT | Conjunto 2",
+   "campaign_id": "900000000000001",
+   "daily_budget": "325000",
+   "optimization_goal": "CONVERSATIONS",
+   "destination_type": "WHATSAPP",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000005",
+   "name": "SINT | Conjunto 3",
+   "campaign_id": "900000000000001",
+   "daily_budget": "390000",
+   "optimization_goal": "CONVERSATIONS",
+   "destination_type": "WHATSAPP",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000006",
+   "name": "SINT | Conjunto 4",
+   "campaign_id": "900000000000002",
+   "daily_budget": "234192",
+   "optimization_goal": "PROFILE_VISIT",
+   "destination_type": "INSTAGRAM_PROFILE_AND_FACEBOOK_PAGE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000007",
+   "name": "SINT | Conjunto 5",
+   "campaign_id": "900000000000002",
+   "daily_budget": "234192",
+   "optimization_goal": "PROFILE_VISIT",
+   "destination_type": "INSTAGRAM_PROFILE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000008",
+   "name": "SINT | Conjunto 6",
+   "campaign_id": "900000000000002",
+   "daily_budget": "156128",
+   "optimization_goal": "PROFILE_VISIT",
+   "destination_type": "INSTAGRAM_PROFILE_AND_FACEBOOK_PAGE",
+   "effective_status": "PAUSED"
+  },
+  {
+   "id": "900000000000009",
+   "name": "SINT | Conjunto 7",
+   "campaign_id": "900000000000002",
+   "daily_budget": "156128",
+   "optimization_goal": "PROFILE_VISIT",
+   "destination_type": "INSTAGRAM_PROFILE_AND_FACEBOOK_PAGE",
+   "effective_status": "PAUSED"
+  }
+ ],
+ "ads": [
+  {
+   "id": "900000000000010",
+   "name": "SINT | Anuncio 1",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000011",
+   "name": "SINT | Anuncio 2",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000012",
+   "name": "SINT | Anuncio 3",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000013",
+   "name": "SINT | Anuncio 4",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000014",
+   "name": "SINT | Anuncio 5",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000009",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000015",
+   "name": "SINT | Anuncio 6",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000008",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000016",
+   "name": "SINT | Anuncio 7",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000017",
+   "name": "SINT | Anuncio 8",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000018",
+   "name": "SINT | Anuncio 9",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000019",
+   "name": "SINT | Anuncio 10",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000020",
+   "name": "SINT | Anuncio 11",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000021",
+   "name": "SINT | Anuncio 12",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000022",
+   "name": "SINT | Anuncio 13",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000023",
+   "name": "SINT | Anuncio 14",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000003",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000024",
+   "name": "SINT | Anuncio 15",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000025",
+   "name": "SINT | Anuncio 16",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000026",
+   "name": "SINT | Anuncio 17",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000004",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000027",
+   "name": "SINT | Anuncio 18",
+   "campaign_id": "900000000000001",
+   "adset_id": "900000000000005",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000028",
+   "name": "SINT | Anuncio 19",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000029",
+   "name": "SINT | Anuncio 20",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000007",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000030",
+   "name": "SINT | Anuncio 21",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  {
+   "id": "900000000000031",
+   "name": "SINT | Anuncio 22",
+   "campaign_id": "900000000000002",
+   "adset_id": "900000000000006",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  }
+ ]
+}
